@@ -1,0 +1,6 @@
+{
+  "name": "Oculus",
+  "description": "An audio-reactive infinite-zoom waypoint music visualizer powered by a single-engine WebGL hierarchical scene graph and Gemini AI landscape composition.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
